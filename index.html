@@ -5,6 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <meta name="title" content="Portfolio" />
+    <meta name="description" content="Professional portfolio of Sunil - Frontend developer creating responsive and modern websites using HTML, CSS, JavaScript." />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://metatags.io/" />
+    <meta property="og:title" content="Portfolio" />
+    <meta property="og:description" content="Professional portfolio of Sunil - Frontend developer creating responsive and modern websites using HTML, CSS, JavaScript." />
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png" />
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://metatags.io/" />
+    <meta property="twitter:title" content="Portfolio" />
+    <meta property="twitter:description" content="Professional portfolio of Sunil - Frontend developer creating responsive and modern websites using HTML, CSS, JavaScript." />
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png" />
+    <!-- Meta Tags Generated with https://metatags.io -->
+    <link rel="icon" href="/assets/image/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="./assets/css/style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
@@ -20,94 +37,107 @@
         </div>
     </div>
     <header>
-        <div class="logo"><span>S</span>unil.</div>
-        <ul class="navlist">
-            <li><a href="#home" style="--i:1;">Home</a></li>
-            <li><a href="#about" style="--i:2;">About</a></li>
-            <li><a href="#services" style="--i:3;">Services</a></li>
-            <li><a href="#skills " style="--i:4;">Skills</a></li>
-            <li><a href="#portfolio" style="--i:5;">Portfolio</a></li>
-            <li><a href="#contact" style="--i:6;">Contact</a></li>
-        </ul>
-        <div id="menu-icon" class="bx bx-menu"></div>
+        <div class="container">
+            <nav class="navlist_main">
+                <div class="logo"><span class="logoName">S</span>unil</div>
+                <ul class="navlist " id="nav">
+                    <li><a href="#home" onclick="navbar2()" style="--i:1;">Home</a></li>
+                    <li><a href="#about" onclick="navbar2()" style="--i:2;">About</a></li>
+                    <li><a href="#services" onclick="navbar2()" style="--i:3;">Services</a></li>
+                    <li><a href="#skills " onclick="navbar2()" style="--i:4;">Skills</a></li>
+                    <li><a href="#portfolio" onclick="navbar2()" style="--i:5;">Portfolio</a></li>
+                    <li><a href="#contact" onclick="navbar2()" style="--i:6;">Contact</a></li>
+                </ul>
+                <div class=" icon d_md_none " onclick="navbar() ">
+                    <span class=" span1 "></span>
+                    <span class=" position_rel span2 "></span>
+                    <span class=" span3 "></span>
+                </div>
+            </nav>
+        </div>
     </header>
-
     <!-- home section------------------------------------>
-    <Section id="home">
-        <div class="container home">
-            <div class="home-content scroll-scale">
-                <h1>Hi! I'm Sunil Verma</h1>
-                <div class="change-text">
-                    <h3>And I'm</h3>
-                    <h3>
-                        <span class="word">Youtuber</span>
-                        <span class="word">Frontend&nbsp;Devloper</span> <span class="word">Graphic&nbsp;Designer</span> <span class="word">UX/UI&nbsp;Designer</span> <span class="word">Web&nbsp;Designer</span>
-                    </h3>
-                    <p>Product Designer and Digital Creative Director working in design field for one years so far.specially in UI/UX,Brading and digital designs.</p>
-                    <div class="info-box">
-                        <div class="email-info">
-                            <h5>Email :</h5>
-                            <span>Sunil1234@gmail.com</span>
+    <Section id="home" class="home py_md_50 py_xsm_20 py_100 ">
+        <div class="container">
+            <div class="row">
+                <div class="col_xlg_7 col-lg-6 col-md-12">
+                    <div class="home-content scroll-scale">
+                        <h1>Hi! I'm Sunil Verma</h1>
+                        <div class="change-text">
+                            <h3>And I'm</h3>
+                            <h3>
+                                <span class="word">Youtuber</span>
+                                <span class="word">Frontend&nbsp;Devloper</span> <span class="word">Graphic&nbsp;Designer</span> <span class="word">UX/UI&nbsp;Designer</span> <span class="word">Web&nbsp;Designer</span>
+                            </h3>
+                            <p>Product Designer and Digital Creative Director working in design field for one years so far.specially in UI/UX,Brading and digital designs.</p>
+                            <div class="info-box">
+                                <div class="email-info">
+                                    <h5>Email :</h5>
+                                    <span>Sunil123@gmail.com</span>
+                                </div>
+                                <div class="behance-info">
+                                    <h5>Behance :</h5>
+                                    <span>Behance.net/sunil</span>
+                                </div>
+                            </div>
+                            <div class="btn-box">
+                                <a href="./assets/image/Sunil_verma_full_stack_cv.pdf" target="_blank" class="btn">Download Cv</a>
+                                <a href="#" target="_blank" class="btn">Hire me Now!</a>
+                            </div>
+                            <div class="social-icons">
+                                <a href="https://www.facebook.com" target="_blank"><i class="bx bxl-facebook"></i></a>
+                                <!-- <a href="https://www.instagram.com/?hl=en" target="_blank"><i class="bx bxl-instagram"></i></a> -->
+                                <a href="https://x.com/?lang=en" target="_blank"><i class="bx bxl-twitter"></i></a>
+                                <a href="https://github.com/" target="_blank"><i class="bx bxl-github"></i></a>
+                                <a href="https://app.netlify.com/teams/sunilverma0358/projects" target="_blank"><i class="bx bxl-netlify"></i></a>
+                            </div>
+
                         </div>
-                        <div class="behance-info">
-                            <h5>Behance :</h5>
-                            <span>Behance.net/sunil</span>
+
+                    </div>
+                </div>
+                <div class="col_xlg_5 col-lg-6 col-md-12">
+                    <div class="home-image scroll-scale ">
+                        <div class="img-box">
+                            <img src="/assets/image/sunilverma.png" alt="main image">
                         </div>
-                    </div>
-                    <div class="btn-box">
-                        <a href="./assets/image/Sunil_verma_full_stack_cv.pdf" class="btn">Download Cv</a>
-                        <a href="#" class="btn">Hire me Now!</a>
-                    </div>
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com"><i class="bx bxl-facebook"></i></a>
-                        <a href="https://www.instagram.com/?hl=en"><i class="bx bxl-instagram"></i></a>
-                        <a href="https://x.com/?lang=en"><i class="bx bxl-twitter"></i></a>
-                        <a href="https://github.com/"><i class="bx bxl-facebook"></i></a>
-
-                    </div>
-
-                </div>
-
-            </div>
-            <div class="home-image scroll-scale ">
-                <div class="img-box">
-                    <img src="/assets/image/sunilverma.png" alt="main image">
-                </div>
-                <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
+                        <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
   <path   stroke="#ffffff"
     stroke-width="1" fill="#12f7ff" ><animate attributeName="d" dur="10000s"repeatCount="indefinite"values="M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;
     M440.5,292.5Q382,335,348,362.5Q314,390,268.5,414Q223,438,185,403Q147,368,82.5,343Q18,318,30.5,253.5Q43,189,93.5,158.5Q144,128,183,91.5Q222,55,281,54Q340,53,386,93Q432,133,465.5,191.5Q499,250,440.5,292.5Z;
     M431,286Q363,322,333.5,345.5Q304,369,264.5,396Q225,423,194,387Q163,351,91.5,334Q20,317,36,254.5Q52,192,105.5,168.5Q159,145,191.5,106.5Q224,68,280.5,64Q337,60,380.5,99Q424,138,461.5,194Q499,250,431,286Z;M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;M452.5,295Q406,340,372.5,372Q339,404,294.5,429.5Q250,455,205,430.5Q160,406,99.5,389Q39,372,32.5,311Q26,250,58.5,204Q91,158,118,113Q145,68,197.5,46.5Q250,25,306,40.5Q362,56,412,92Q462,128,480.5,189Q499,250,452.5,295Z;"></animate>
   </path>
 </svg></div>
-                <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
+                        <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
   <path stroke="#ffffff"
     stroke-width="1" fill="#12f7ff"><animate attributeName="d" dur="10000s"repeatCount="indefinite"values="M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;
     M440.5,292.5Q382,335,348,362.5Q314,390,268.5,414Q223,438,185,403Q147,368,82.5,343Q18,318,30.5,253.5Q43,189,93.5,158.5Q144,128,183,91.5Q222,55,281,54Q340,53,386,93Q432,133,465.5,191.5Q499,250,440.5,292.5Z;
     M431,286Q363,322,333.5,345.5Q304,369,264.5,396Q225,423,194,387Q163,351,91.5,334Q20,317,36,254.5Q52,192,105.5,168.5Q159,145,191.5,106.5Q224,68,280.5,64Q337,60,380.5,99Q424,138,461.5,194Q499,250,431,286Z;M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;M452.5,295Q406,340,372.5,372Q339,404,294.5,429.5Q250,455,205,430.5Q160,406,99.5,389Q39,372,32.5,311Q26,250,58.5,204Q91,158,118,113Q145,68,197.5,46.5Q250,25,306,40.5Q362,56,412,92Q462,128,480.5,189Q499,250,452.5,295Z;"></animate>
   </path>
 </svg>
-                </div>
-                <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
+                        </div>
+                        <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
   <path stroke="#ffffff"
     stroke-width="1" fill="#12f7ff"><animate attributeName="d" dur="10000s"repeatCount="indefinite"values="M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;
     M440.5,292.5Q382,335,348,362.5Q314,390,268.5,414Q223,438,185,403Q147,368,82.5,343Q18,318,30.5,253.5Q43,189,93.5,158.5Q144,128,183,91.5Q222,55,281,54Q340,53,386,93Q432,133,465.5,191.5Q499,250,440.5,292.5Z;
     M431,286Q363,322,333.5,345.5Q304,369,264.5,396Q225,423,194,387Q163,351,91.5,334Q20,317,36,254.5Q52,192,105.5,168.5Q159,145,191.5,106.5Q224,68,280.5,64Q337,60,380.5,99Q424,138,461.5,194Q499,250,431,286Z;M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;M452.5,295Q406,340,372.5,372Q339,404,294.5,429.5Q250,455,205,430.5Q160,406,99.5,389Q39,372,32.5,311Q26,250,58.5,204Q91,158,118,113Q145,68,197.5,46.5Q250,25,306,40.5Q362,56,412,92Q462,128,480.5,189Q499,250,452.5,295Z;"></animate>
   </path>
 </svg>
-                </div>
-                <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
+                        </div>
+                        <div class="liquid-shape"><svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
   <path   stroke="#ffffff"
     stroke-width="1" fill="#12f7ff" ><animate attributeName="d" dur="10000s"repeatCount="indefinite"values="M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;
     M440.5,292.5Q382,335,348,362.5Q314,390,268.5,414Q223,438,185,403Q147,368,82.5,343Q18,318,30.5,253.5Q43,189,93.5,158.5Q144,128,183,91.5Q222,55,281,54Q340,53,386,93Q432,133,465.5,191.5Q499,250,440.5,292.5Z;
     M431,286Q363,322,333.5,345.5Q304,369,264.5,396Q225,423,194,387Q163,351,91.5,334Q20,317,36,254.5Q52,192,105.5,168.5Q159,145,191.5,106.5Q224,68,280.5,64Q337,60,380.5,99Q424,138,461.5,194Q499,250,431,286Z;M442.5,289.5Q386,329,356.5,356.5Q327,384,288.5,412Q250,440,211,413Q172,386,106.5,378.5Q41,371,38,310.5Q35,250,72.5,209.5Q110,169,131,124Q152,79,201,56Q250,33,304,48Q358,63,409,96Q460,129,479.5,189.5Q499,250,442.5,289.5Z;M452.5,295Q406,340,372.5,372Q339,404,294.5,429.5Q250,455,205,430.5Q160,406,99.5,389Q39,372,32.5,311Q26,250,58.5,204Q91,158,118,113Q145,68,197.5,46.5Q250,25,306,40.5Q362,56,412,92Q462,128,480.5,189Q499,250,452.5,295Z;"></animate>
   </path>
 </svg></div>
+                    </div>
+                </div>
             </div>
         </div>
     </Section>
     <!-- about section------------------------------------>
-    <section id="about" class="about-bg">
+    <section id="about" class="about-bg py_md_50 py_xsm_20 py_100">
         <div class="container">
             <div class="about">
                 <div class="img-about scroll-scale"><img src="/assets/image/about image.png" alt="about">
@@ -121,19 +151,25 @@
                         <p>Happy Clients</p>
                     </div>
                 </div>
-                <div class="about-content scroll-scale"><span>Let me introduce myself</span>
+                <div class="about-content scroll-scale"><span class="main_small_text">Let me introduce myself</span>
                     <h2>About Me</h2>
                     <h3>A story of good</h3>
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Provident, cum nisi! Harum assumenda voluptatem, accusantium quasi neque enim odit porro fugiat aspernatur aliquam, voluptatum modi quas minus quis explicabo recusandae.</p>
-                    <div class="btn-box">
-                        <a href="#" class="btn">Read more</a>
+                    <div class="box_more">
+                        <p>My name is Sunil Verma. I am a passionate front-end developer from Haryana, India. I specialize in modern web technologies like React, Next.js, Bootstrap, CSS, and Tailwind CSS. I enjoy building responsive, fast, and user-friendly
+                            websites. I am always eager to learn new technologies and improve my development skills.
+                            <span class="more d_none">I enjoy building responsive and user-friendly websites.I am continuously learning and improving my skills to grow in the tech field.</span>
+                        </p>
+
+                        <div class="btn-box">
+                            <button class="btn read-btn">Read more</button>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
     <!-- services section -->
-    <section id=" services " class="services ">
+    <section id="services" class="services py_md_50 py_xsm_20 py_100">
         <div class="container">
             <div class="main-text scroll-scale "><span>What i will do for you</span>
                 <h2>Our Services</h2>
@@ -141,33 +177,39 @@
             <div class="row ">
                 <div class="col-3 col-lg-6 col-md-12">
                     <div class="section-services scroll-bottom h_100">
-                        <div class="service-box"><i class="bx bxs-layer service-icon"></i>
+                        <div class="service-box box_more"><i class="bx bxs-layer service-icon"></i>
                             <h3>Graphic Designer</h3>
-                            <p>A graphic designer creates visual content—like logos, layouts, and illustrations—to communicate ideas and solve problems through typography, imagery, and colour.</p>
+                            <p>A graphic designer creates visual content—like logos, layouts, and illustrations—to communicate ideas and solve problems through typography, imagery, and colour.<span class="more d_none">
+  Honesty leads to true happiness
+</span></p>
                             <div class="service-btn ">
-                                <div class="btn-box "><a href="# " class="btn ">Read more</a></div>
+                                <div class="btn-box "><button class="btn read-btn ">Read more</button></div>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="col-3 col-lg-6 col-md-12 mt-25">
                     <div class="section-services scroll-bottom h_100">
-                        <div class="service-box"><i class="bx bx-code service-icon"></i>
+                        <div class="service-box box_more"><i class="bx bx-code service-icon"></i>
                             <h3>Frontend Devloper</h3>
-                            <p>A frontend developer builds the user-facing part of websites and applications using HTML, CSS, and JavaScript to create interactive, responsive, and visually engaging interfaces.</p>
+                            <p>A frontend developer builds the user-facing part of websites and applications using HTML, CSS, and JavaScript to create interactive, responsive, and visually engaging interfaces.<span class="more d_none">
+ Truth always wins in life
+</span></p>
                             <div class="service-btn ">
-                                <div class="btn-box "><a href="# " class="btn">Read more</a></div>
+                                <div class="btn-box "><button class="btn read-btn ">Read more</button></div>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="col-3 col-md-12 col-lg-12 mt-25 mt-20 mt-lg-25">
                     <div class="section-services scroll-bottom h_100">
-                        <div class="service-box "><i class="bx bx-desktop service-icon"></i>
+                        <div class="service-box box_more "><i class="bx bx-desktop service-icon"></i>
                             <h3>Backend Devloper</h3>
-                            <p>A backend developer builds and manages the server-side logic, databases, and APIs that power a website's core functionality.</p>
+                            <p>A backend developer builds and manages the server-side logic, databases, and APIs that power a website's core functionality.<span class="more d_none">
+Be kind even when difficult
+</span></p>
                             <div class="service-btn">
-                                <div class="btn-box"><a href="# " class="btn">Read more</a></div>
+                                <div class="btn-box "><button class="btn read-btn ">Read more</button></div>
                             </div>
 
                         </div>
@@ -177,15 +219,14 @@
         </div>
     </section>
     <!----------------------skill section -------------------- -->
-    <section id="skills" class="skills">
-
+    <section id="skills" class="skills py_md_50 py_xsm_20 py_100">
         <div class="container">
             <div class="main-text scroll-scale ">
                 <span>Technical and professional</span>
                 <h2>My Skills</h2>
             </div>
             <div class="row">
-                <div class="col-sm-12 col-lg-6">
+                <div class="col-sm-12 col-lg-6 col-6">
                     <div class="skill-left scroll-scale">
                         <h3 class="skill_text">Technical skill</h3>
                         <div class="skill-bar">
@@ -240,46 +281,44 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-sm-12 col-lg-6 mt_lg_0 mt_xsm_24">
+                <div class="col-sm-12 col-lg-6 col-6 mt_lg_0 mt_xsm_24 mt_sm_24">
                     <div class="scroll-scale">
                         <h3 class="skill_text">Professional skill</h3>
                         <div class="professional">
                             <div class="row">
-                                <div class="col-6 col-xsm-12">
+                                <div class="col-6">
                                     <div class="box">
                                         <div class="circle" data-dots="80" data-percent="90"></div>
                                         <div class="text"><big>90%</big><small>Team work</small></div>
                                     </div>
                                 </div>
-                                <div class="col-6 col-xsm-12">
+                                <div class="col-6">
                                     <div class="box">
                                         <div class="circle" data-dots="80" data-percent="80"></div>
                                         <div class="text "><big>80%</big><small>Creativity</small></div>
                                     </div>
                                 </div>
-                                <div class="col-6 col-xsm-12 pt-lg-20">
+                                <div class="col-6 pt-lg-20">
                                     <div class="box">
                                         <div class="circle" data-dots="80" data-percent="60"></div>
                                         <div class="text"><big>60%</big><small>Comiunication</small></div>
                                     </div>
                                 </div>
-                                <div class="col-6 col-xsm-12 pt-lg-20">
+                                <div class="col-6 pt-lg-20">
                                     <div class="box ">
                                         <div class="circle" data-dots="80 " data-percent="70"></div>
                                         <div class="text"><big>70%</big><small>Project Mangement</small></div>
                                     </div>
                                 </div>
                             </div>
-
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-
     </section>
     <!-- portfolio -->
-    <section id="portfolio" class="portfolio">
+    <section id="portfolio" class="portfolio py_md_50 py_xsm_20 py_100">
         <div class="container">
             <div class="main-text scroll-scale"><span>what i will do for you</span>
                 <h2>Latest Project</h2>
@@ -297,17 +336,17 @@
                         <div class="port-content ">
                             <h3>Graphic Design</h3>
                             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores libero tenetur a consequatur. Laboriosam mollitia dolorum culpa. </p>
-                            <a href="# "><i class="bx bx-link-external "></i></a>
+                            <a href="# " target="_blank"><i class="bx bx-link-external "></i></a>
                         </div>
                     </div>
                 </div>
-                <div class="col-3 col-lg-6 col-sm-12 mt_lg_24 mt_lg_0 mt_xsm_24">
+                <div class="col-3 col-lg-6 col-sm-12 mt_lg_24 mt_lg_0 mt_sm_24 mt_xsm_24">
                     <div class="port-box mix all ">
                         <div class="port-image "><img src="/assets/image/2.jpg " alt="G"></div>
                         <div class="port-content ">
-                            <h3>Graphic Design</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores libero tenetur a consequatur. Laboriosam mollitia dolorum culpa. </p>
-                            <a href="# "><i class="bx bx-link-external "></i></a>
+                            <h3>Frontend Devloper</h3>
+                            <p>Kindness always comes back stronger </p>
+                            <a href="# " target="_blank"><i class="bx bx-link-external "></i></a>
                         </div>
                     </div>
                 </div>
@@ -316,8 +355,8 @@
                         <div class="port-image "><img src="/assets/image/3.jpg " alt="G"></div>
                         <div class="port-content ">
                             <h3>Graphic Design</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores libero tenetur a consequatur. Laboriosam mollitia dolorum culpa. </p>
-                            <a href="# "><i class="bx bx-link-external "></i></a>
+                            <p>Help others without expecting anything </p>
+                            <a href="# " target="_blank"><i class="bx bx-link-external "></i></a>
                         </div>
                     </div>
                 </div>
@@ -325,9 +364,9 @@
                     <div class="port-box mix project ">
                         <div class="port-image "><img src="/assets/image/4.jpg " alt="G"></div>
                         <div class="port-content ">
-                            <h3>Graphic Design</h3>
+                            <h3>Backend Devloper</h3>
                             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores libero tenetur a consequatur. Laboriosam mollitia dolorum culpa. </p>
-                            <a href="# "><i class="bx bx-link-external "></i></a>
+                            <a href="# " target="_blank"><i class="bx bx-link-external "></i></a>
                         </div>
                     </div>
                 </div>
@@ -336,8 +375,8 @@
                         <div class="port-image "><img src="/assets/image/5.jpg " alt="G"></div>
                         <div class="port-content ">
                             <h3>Graphic Design</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores libero tenetur a consequatur. Laboriosam mollitia dolorum culpa. </p>
-                            <a href="# "><i class="bx bx-link-external "></i></a>
+                            <p>Good deeds never go unnoticed </p>
+                            <a href="# " target="_blank"><i class="bx bx-link-external "></i></a>
                         </div>
                     </div>
                 </div>
@@ -345,9 +384,9 @@
                     <div class="port-box mix web ">
                         <div class="port-image "><img src="/assets/image/6.jpg " alt="G"></div>
                         <div class="port-content ">
-                            <h3>Graphic Design</h3>
+                            <h3>FullStack Devloper</h3>
                             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores libero tenetur a consequatur. Laboriosam mollitia dolorum culpa. </p>
-                            <a href="# "><i class="bx bx-link-external "></i></a>
+                            <a href="# " target="_blank"><i class="bx bx-link-external "></i></a>
                         </div>
                     </div>
                 </div>
@@ -356,28 +395,32 @@
 
     </section>
     <!-- contact section -->
-    <section id="contact" class="contant">
-        <div class="main-text scroll-scale">
-            <span>ask me question</span>
-            <h2>Contact Me!</h2>
+    <section id="contact" class="contant py_md_50 py_xsm_20 py_100">
+        <div class="container">
+            <div class="main-text scroll-scale">
+                <span>ask me question</span>
+                <h2>Contact Me!</h2>
+            </div>
+            <form action="#" class="scroll-bottom" id="myForm">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="address" placeholder="Address" required>
+                <input type="tel" name="phone" placeholder="Phone Number" pattern="[0-9]{10}" maxlength="10" required>
+                <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <div class="btn-box formbtn">
+                    <button class="btn" type="submit">Send Message</button>
+                </div>
+            </form>
         </div>
-        <form action="#" class="scroll-bottom">
-            <input type="text " placeholder="Your Name ">
-            <input type="email " placeholder="Your Email ">
-            <input type="text " placeholder="Address ">
-            <input type="number " placeholder="Phone Number ">
-            <textarea name=" " id=" " cols="30 " row="10 " placeholder="Your Message "></textarea>
-            <div class="btn-box formbtn "><button class="btn " type="submit ">Send Message</button></div>
-        </form>
     </section>
     <!-- -----------footer----------- -->
-    <footer>
+    <footer class="py_md_50 py_xsm_20 footer_py">
         <p>Copyright &copy;<span id="year"></span> || All Right Reserved.</p>
         <!-- <a href="#home "><i class="bx bx-up-arrow-alt "></i></a>--></footer>
     <button id="backtotop" onclick="window.scroll(0,0)" class=" d_none back_top_btn ">
         <p class="back mb-0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="20" height="20">
                 <path
-                    d="M3.22 10.53a.749.749 0 0 1 0-1.06l4.25-4.25a.749.749 0 0 1 1.06 0l4.25 4.25a.749.749 0 1 1-1.06 1.06L8 6.811 4.28 10.53a.749.749 0 0 1-1.06 0Z" fill="white">
+                    d="M3.22 10.53a.749.749 0 0 1 0-1.06l4.25-4.25a.749.749 0 0 1 1.06 0l4.25 4.25a.749.749 0 1 1-1.06 1.06L8 6.811 4.28 10.53a.749.749 0 0 1-1.06 0Z" fill="#250821">
                 </path>
             </svg></p>
     </button>
